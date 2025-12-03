@@ -55,9 +55,9 @@ public class MainActivity extends AppCompatActivity {
                                 dialogInterface.dismiss();
                             }
                         })
-                .attachAlphaSlideBar(true) // the default value is true.
-                .attachBrightnessSlideBar(true)  // the default value is true.
-                .setBottomSpace(12) // set a bottom space between the last slidebar and buttons.
+                .attachAlphaSlideBar(true)
+                .attachBrightnessSlideBar(true)
+                .setBottomSpace(12)
                 .show();
     }
 
