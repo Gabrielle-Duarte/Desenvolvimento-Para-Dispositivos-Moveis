@@ -67,7 +67,6 @@ public class MainActivity extends AppCompatActivity {
         mapView.getController().setZoom(18);
         mapView.invalidate();
     }
-
     public void requestPermission(){
         ActivityCompat.requestPermissions(
                 this, new String[]{Manifest.permission.ACCESS_FINE_LOCATION}, 1
